@@ -1,0 +1,17 @@
+# Secrets — never commit this
+.env
+
+# Virtual environment
+myenv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+
+output/
+repairs/
+nyc-taxi/run.bat
